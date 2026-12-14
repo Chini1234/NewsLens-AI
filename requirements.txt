@@ -1,0 +1,9 @@
+
+streamlit
+pandas
+numpy
+requests
+feedparser
+beautifulsoup4
+plotly
+scikit-learn
