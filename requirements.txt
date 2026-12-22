@@ -1,9 +1,12 @@
-
-streamlit
-pandas
-numpy
+streamlit==1.68.0
+pandas==3.1.2
+numpy==2.4.6
 requests
 feedparser
 beautifulsoup4
 plotly
-scikit-learn
+scikit-learn==1.9.1
+transformers==4.57.6
+torch
+sentencepiece
+joblib
