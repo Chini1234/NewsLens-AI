@@ -1,6 +1,8 @@
 
 # NewsLens AI
+## 🚀 Live Demo
 
+Try NewsLens AI here: [Launch NewsLens AI](https://newslens-ai-chinmayee.streamlit.app/)
 ### Your world. One intelligent feed.
 
 NewsLens AI is a Python-based news aggregation dashboard that collects news from RSS feeds, stores articles in an SQLite database, and presents them through an interactive Streamlit web application.
